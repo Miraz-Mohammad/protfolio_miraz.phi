@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Explore Bangladesh | Travel Guide & Tour Packages</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --green: #047857;
+            --green-dark: #065f46;
+            --amber: #d97706;
+            --dark: #0f172a;
+            --bg: #f8fafc;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: var(--bg);
+            color: var(--dark);
+        }
+
+        h1, h2, h3, h5, .navbar-brand {
+            font-family: 'Fraunces', serif;
+        }
+
+        .navbar {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+        }
+
+        .navbar-brand {
+            color: var(--green);
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+
+        .btn-travel {
+            background: var(--green);
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            padding: 0.65rem 1.6rem;
+            font-weight: 600;
+            transition: all 0.25s ease;
+        }
+
+        .btn-travel:hover {
+            background: var(--green-dark);
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(6, 78, 59, 0.68), rgba(15, 23, 42, 0.72)),
+                url('images/dest-coxs.jpg') center/cover no-repeat;
+            color: #fff;
+            padding: 7rem 0;
+        }
+
+        .section-pad {
+            padding: 5rem 0;
+        }
+
+        .dest-card {
+            background: #fff;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .dest-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 14px 28px rgba(4, 120, 87, 0.12);
+        }
+
+        .dest-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .package-card {
+            background: #fff;
+            border: 1px solid rgba(15, 23, 42, 0.1);
+            border-radius: 18px;
+            padding: 2rem;
+            height: 100%;
+            transition: transform 0.25s ease;
+        }
+
+        .package-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .package-featured {
+            border: 2px solid var(--green);
+            box-shadow: 0 16px 36px rgba(4, 120, 87, 0.14);
+            position: relative;
+        }
+
+        footer {
+            background: #064e3b;
+            color: #d1fae5;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#home"><i class="bi bi-compass me-1"></i>Explore BD</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#travelNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="travelNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#packages">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tips">Travel Tips</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#booking">Book Now</a></li>
+                </ul>
+                <a class="btn btn-travel" href="#booking">Plan Your Trip</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="hero text-center">
+        <div class="container">
+            <span class="badge bg-warning text-dark rounded-pill px-3 py-2 mb-3 fw-semibold">Discover Beauty • Nature • Heritage</span>
+            <h1 class="display-3 fw-bold mb-3">Explore the Hidden Gems of Bangladesh</h1>
+            <p class="lead mx-auto mb-4" style="max-width: 680px;">From the world's longest natural sea beach to lush tea gardens and mystic mangrove forests—start your next journey here.</p>
+            <a href="#destinations" class="btn btn-travel me-2">Top Destinations</a>
+            <a href="#packages" class="btn btn-outline-light rounded-pill px-4 py-2 fw-semibold">View Packages</a>
+        </div>
+    </header>
+
+    <!-- Destinations -->
+    <section id="destinations" class="section-pad">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="text-uppercase fw-bold small mb-1" style="color: var(--green);">Where to Go</p>
+                <h2 class="display-6 fw-bold">Popular Destinations</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="dest-card h-100">
+                        <img src="images/dest-coxs.jpg" alt="Cox's Bazar">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="mb-0">Cox's Bazar</h5>
+                                <span class="badge bg-success-subtle text-success rounded-pill">Sea Beach</span>
+                            </div>
+                            <p class="text-secondary small mb-0">Walk along the 120 km sandy shoreline and watch breathtaking sunsets over the Bay of Bengal.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="dest-card h-100">
+                        <img src="images/dest-sundarban.jpg" alt="Sundarbans">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="mb-0">Sundarbans</h5>
+                                <span class="badge bg-success-subtle text-success rounded-pill">Forest</span>
+                            </div>
+                            <p class="text-secondary small mb-0">Cruise through the largest mangrove forest on Earth, home to the Royal Bengal Tiger.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="dest-card h-100">
+                        <img src="images/dest-sajek.jpg" alt="Sajek Valley">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="mb-0">Sajek Valley</h5>
+                                <span class="badge bg-success-subtle text-success rounded-pill">Hills</span>
+                            </div>
+                            <p class="text-secondary small mb-0">Wake up above the clouds surrounded by green mountain ranges in Rangamati.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="dest-card h-100">
+                        <img src="images/dest-sylhet.jpg" alt="Sylhet">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="mb-0">Sreemangal, Sylhet</h5>
+                                <span class="badge bg-success-subtle text-success rounded-pill">Tea Garden</span>
+                            </div>
+                            <p class="text-secondary small mb-0">Explore rolling emerald tea estates, waterfalls, and the famous seven-layer tea.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="dest-card h-100">
+                        <img src="images/dest-saintmartin.jpg" alt="Saint Martin">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="mb-0">Saint Martin's Island</h5>
+                                <span class="badge bg-success-subtle text-success rounded-pill">Island</span>
+                            </div>
+                            <p class="text-secondary small mb-0">Crystal-clear turquoise water, coral beaches, and peaceful starry nights.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="dest-card h-100">
+                        <img src="images/dest-bandarban.jpg" alt="Bandarban">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="mb-0">Bandarban</h5>
+                                <span class="badge bg-success-subtle text-success rounded-pill">Adventure</span>
+                            </div>
+                            <p class="text-secondary small mb-0">Trek through Nilgiri, Nafakhum waterfalls, and serene hill tracts.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages -->
+    <section id="packages" class="section-pad bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="text-uppercase fw-bold small mb-1" style="color: var(--green);">Best Deals</p>
+                <h2 class="display-6 fw-bold">Tour Packages</h2>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+                <div class="col-md-4">
+                    <div class="package-card d-flex flex-column">
+                        <h5>Weekend Escape</h5>
+                        <p class="text-secondary small">Sreemangal • 2 Days / 1 Night</p>
+                        <h3 class="fw-bold my-3" style="color: var(--green);">৳4,500 <small class="fs-6 text-secondary fw-normal">/ person</small></h3>
+                        <ul class="list-unstyled small text-secondary mb-4">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>AC Bus Transport</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Eco Resort Stay</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Tea Garden Guided Tour</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Daily Breakfast</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline-success rounded-pill mt-auto fw-semibold">Choose Plan</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="package-card package-featured d-flex flex-column">
+                        <span class="badge bg-success rounded-pill position-absolute top-0 end-0 m-3 px-3 py-2">Most Popular</span>
+                        <h5>Beach & Island</h5>
+                        <p class="text-secondary small">Cox's Bazar + Saint Martin • 4 Days / 3 Nights</p>
+                        <h3 class="fw-bold my-3" style="color: var(--green);">৳9,800 <small class="fs-6 text-secondary fw-normal">/ person</small></h3>
+                        <ul class="list-unstyled small text-secondary mb-4">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>AC Bus & Ship Tickets</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>3-Star Sea View Hotel</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>All Meals & BBQ Night</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Local Sightseeing Tour</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-travel mt-auto">Book Popular Plan</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="package-card d-flex flex-column">
+                        <h5>Hill & Cloud Trek</h5>
+                        <p class="text-secondary small">Sajek Valley • 3 Days / 2 Nights</p>
+                        <h3 class="fw-bold my-3" style="color: var(--green);">৳7,200 <small class="fs-6 text-secondary fw-normal">/ person</small></h3>
+                        <ul class="list-unstyled small text-secondary mb-4">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Chander Gari Transport</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Hilltop Wooden Cottage</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Alutila Cave Entry</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Dedicated Tour Guide</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline-success rounded-pill mt-auto fw-semibold">Choose Plan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Tips -->
+    <section id="tips" class="section-pad">
+        <div class="container" style="max-width: 820px;">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Essential Travel Tips</h2>
+            </div>
+            <ul class="list-group list-group-flush rounded-4 shadow-sm border overflow-hidden">
+                <li class="list-group-item p-3"><i class="bi bi-sun-fill text-warning me-2"></i><strong>Best Season:</strong> October to March offers pleasant weather for beaches, hills, and the Sundarbans.</li>
+                <li class="list-group-item p-3"><i class="bi bi-bag-check-fill text-success me-2"></i><strong>Pack Smart:</strong> Carry light cotton clothes, comfortable walking shoes, sunscreen, and a valid NID card.</li>
+                <li class="list-group-item p-3"><i class="bi bi-shield-check text-primary me-2"></i><strong>Respect Nature:</strong> Keep beaches and hills clean—avoid single-use plastics during your trip.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section id="booking" class="section-pad bg-white">
+        <div class="container" style="max-width: 740px;">
+            <div class="p-4 p-md-5 rounded-4 shadow-sm border" style="background: var(--bg);">
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold">Book Your Next Adventure</h2>
+                    <p class="text-secondary small">Reserve your preferred destination and travel dates below.</p>
+                </div>
+                <form action="#" method="POST">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label fw-medium">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Your full name" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-medium">Email Address</label>
+                            <input type="email" class="form-control" placeholder="you@example.com" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-medium">Destination</label>
+                            <select class="form-select" required>
+                                <option value="">Select destination...</option>
+                                <option>Cox's Bazar</option>
+                                <option>Sundarbans</option>
+                                <option>Sajek Valley</option>
+                                <option>Sreemangal, Sylhet</option>
+                                <option>Saint Martin's Island</option>
+                                <option>Bandarban</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-medium">Package</label>
+                            <select class="form-select" required>
+                                <option value="">Select package...</option>
+                                <option>Weekend Escape (৳4,500)</option>
+                                <option>Beach & Island (৳9,800)</option>
+                                <option>Hill & Cloud Trek (৳7,200)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-medium">Travel Date</label>
+                            <input type="date" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-medium">Travellers</label>
+                            <input type="number" class="form-control" min="1" max="30" value="2" required>
+                        </div>
+                        <div class="col-12 mt-4">
+                            <button type="submit" class="btn btn-travel w-100">Confirm Booking Request</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 text-center">
+        <div class="container">
+            <p class="mb-0 small">© 2026 Explore Bangladesh. Designed by <a href="index.html" class="text-warning text-decoration-none">Miraz Mohammad Antor</a>.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

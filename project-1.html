@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Spice Garden | Authentic Dining & Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand: #c2410c;
+            --brand-dark: #9a3412;
+            --dark: #1c1917;
+            --cream: #fffaf5;
+            --muted: #57534e;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: var(--cream);
+            color: var(--dark);
+        }
+
+        h1, h2, h3, h5, .navbar-brand {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .navbar {
+            background: rgba(255, 250, 245, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(28, 25, 23, 0.08);
+        }
+
+        .navbar-brand {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--brand);
+        }
+
+        .btn-brand {
+            background: var(--brand);
+            color: #fff;
+            border-radius: 50px;
+            padding: 0.65rem 1.6rem;
+            font-weight: 600;
+            border: none;
+            transition: all 0.25s ease;
+        }
+
+        .btn-brand:hover {
+            background: var(--brand-dark);
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(28, 25, 23, 0.68), rgba(28, 25, 23, 0.68)),
+                url('images/rest-hero.jpg') center/cover no-repeat;
+            color: #fff;
+            padding: 7rem 0;
+        }
+
+        .section-pad {
+            padding: 5rem 0;
+        }
+
+        .menu-card {
+            background: #fff;
+            border: 1px solid rgba(28, 25, 23, 0.08);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 14px 28px rgba(28, 25, 23, 0.1);
+        }
+
+        .menu-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .price-badge {
+            background: rgba(194, 65, 12, 0.1);
+            color: var(--brand);
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 14px;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.03);
+        }
+
+        footer {
+            background: var(--dark);
+            color: #d6d3d1;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#home"><i class="bi bi-fire me-1"></i>Spice Garden</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#restNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="restNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Reserve</a></li>
+                </ul>
+                <a class="btn btn-brand" href="#contact">Book a Table</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="hero text-center">
+        <div class="container">
+            <span class="badge bg-warning text-dark rounded-pill px-3 py-2 mb-3 fw-semibold">Fresh • Authentic • Handcrafted</span>
+            <h1 class="display-3 fw-bold mb-3">Taste the Rich Flavors of Spice Garden</h1>
+            <p class="lead mx-auto mb-4" style="max-width: 650px;">Freshly ground spices, traditional recipes, and a warm dining atmosphere in the heart of Dhaka.</p>
+            <a href="#menu" class="btn btn-brand me-2">Explore Menu</a>
+            <a href="#contact" class="btn btn-outline-light rounded-pill px-4 py-2 fw-semibold">Reserve Now</a>
+        </div>
+    </header>
+
+    <!-- About / Values -->
+    <section id="about" class="section-pad bg-white">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <img src="images/rest-about.jpg" alt="Restaurant Interior" class="img-fluid rounded-4 shadow-sm">
+                </div>
+                <div class="col-lg-6">
+                    <p class="text-uppercase fw-bold small" style="color: var(--brand);">Our Story</p>
+                    <h2 class="display-6 fw-bold mb-3">Crafted with Passion Since 2018</h2>
+                    <p class="text-secondary mb-4">We source locally grown organic produce and hand-picked spices daily. Whether it's a family dinner or a casual evening with friends, every dish is cooked fresh to order.</p>
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="p-3 rounded-3" style="background: var(--cream);">
+                                <h5 class="mb-1"><i class="bi bi-clock text-danger me-1"></i> Opening Hours</h5>
+                                <small class="text-secondary">Sat – Thu: 12 PM – 11 PM<br>Friday: 2 PM – 11:30 PM</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="p-3 rounded-3" style="background: var(--cream);">
+                                <h5 class="mb-1"><i class="bi bi-award text-danger me-1"></i> Quality First</h5>
+                                <small class="text-secondary">100% Halal Ingredients<br>Hygienic Open Kitchen</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="section-pad">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="text-uppercase fw-bold small mb-1" style="color: var(--brand);">Our Specials</p>
+                <h2 class="display-6 fw-bold">Signature Menu</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card h-100">
+                        <img src="images/menu-biryani.jpg" alt="Chicken Dum Biryani">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="mb-0">Royal Dum Biryani</h5>
+                                <span class="price-badge">৳380</span>
+                            </div>
+                            <p class="text-secondary small mb-0">Fragrant basmati rice slow-cooked with saffron, tender chicken, and aromatic spices.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card h-100">
+                        <img src="images/menu-butter.jpg" alt="Butter Chicken">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="mb-0">Butter Chicken Masala</h5>
+                                <span class="price-badge">৳420</span>
+                            </div>
+                            <p class="text-secondary small mb-0">Char-grilled chicken simmered in a velvety tomato, butter, and cream gravy.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card h-100">
+                        <img src="images/menu-platter.jpg" alt="Grilled Beef Platter">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="mb-0">Smoked Beef Platter</h5>
+                                <span class="price-badge">৳650</span>
+                            </div>
+                            <p class="text-secondary small mb-0">Flame-grilled spiced beef served with garlic naan, coleslaw, and herb dip.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card h-100">
+                        <img src="images/menu-kala.jpg" alt="Beef Kala Bhuna">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="mb-0">Chittagong Kala Bhuna</h5>
+                                <span class="price-badge">৳490</span>
+                            </div>
+                            <p class="text-secondary small mb-0">Traditional dark-roasted spicy beef curry cooked with 15 roasted whole spices.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card h-100">
+                        <img src="images/menu-tandoori.jpg" alt="Tandoori Chicken">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="mb-0">Classic Tandoori Chicken</h5>
+                                <span class="price-badge">৳340</span>
+                            </div>
+                            <p class="text-secondary small mb-0">Yogurt and chili marinated chicken roasted in a traditional clay oven.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card h-100">
+                        <img src="images/menu-lassi.jpg" alt="Mango Lassi">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="mb-0">Mango Mint Lassi</h5>
+                                <span class="price-badge">৳180</span>
+                            </div>
+                            <p class="text-secondary small mb-0">Chilled creamy yogurt blended with ripe mangoes and a hint of fresh mint.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section-pad bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="text-uppercase fw-bold small mb-1" style="color: var(--brand);">Atmosphere</p>
+                <h2 class="display-6 fw-bold">Photo Gallery</h2>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4"><img class="gallery-img" src="images/gal-1.jpg" alt="Fine dining dish"></div>
+                <div class="col-md-4"><img class="gallery-img" src="images/gal-2.jpg" alt="Spice platter"></div>
+                <div class="col-md-4"><img class="gallery-img" src="images/gal-3.jpg" alt="Cozy seating"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Reservation -->
+    <section id="contact" class="section-pad">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-5">
+                    <p class="text-uppercase fw-bold small mb-1" style="color: var(--brand);">Reservation</p>
+                    <h2 class="display-6 fw-bold mb-3">Book a Table</h2>
+                    <p class="text-secondary mb-4">Planning a dinner or celebration? Reserve your table in advance and we will have everything ready for you.</p>
+                    <p class="mb-2"><i class="bi bi-geo-alt-fill text-danger me-2"></i> House 12, Road 7, Dhanmondi, Dhaka</p>
+                    <p class="mb-2"><i class="bi bi-telephone-fill text-danger me-2"></i> +880 1890-638581</p>
+                    <p class="mb-0"><i class="bi bi-envelope-fill text-danger me-2"></i> hello@spicegarden.com</p>
+                </div>
+                <div class="col-lg-7">
+                    <form class="bg-white p-4 p-md-5 rounded-4 shadow-sm border" action="#" method="POST">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-medium">Full Name</label>
+                                <input type="text" class="form-control" placeholder="Your name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-medium">Phone / Email</label>
+                                <input type="text" class="form-control" placeholder="Contact info" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-medium">Date</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-medium">Guests</label>
+                                <input type="number" class="form-control" min="1" max="20" value="2" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-medium">Special Request</label>
+                                <textarea class="form-control" rows="3" placeholder="Birthday setup, window seat, etc."></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-brand w-100">Confirm Reservation</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 text-center">
+        <div class="container">
+            <p class="mb-0 small">© 2026 Spice Garden Restaurant. Designed by <a href="index.html" class="text-warning text-decoration-none">Miraz Mohammad Antor</a>.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
